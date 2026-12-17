@@ -1,0 +1,5 @@
+{
+  "kind": "link",
+  "source": "github:Neurrone/soc-access",
+  "packages": ["songs-of-conquest-access", "songs-of-conquest"]
+}
